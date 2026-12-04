@@ -19,7 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="API.cpp" />
+    <ClCompile Include="6.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="test.txt" />

@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="API.cpp">
+    <ClCompile Include="6.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
